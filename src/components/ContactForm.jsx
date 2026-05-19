@@ -11,12 +11,6 @@ function ContactForm() {
         <textarea placeholder="message" rows="5" />
         <button type="submit">submit</button>
       </form>
-
-      <div className="socials">
-        <span>instagram</span>
-        <span>linkedin</span>
-        <span>tiktok</span>
-      </div>
     </section>
   );
 }

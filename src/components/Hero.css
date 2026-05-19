@@ -1,5 +1,114 @@
 .hero {
-    height: 1080px;
-    padding: 2rem 2rem;
-    padding-top: 10rem;
+  position: relative;
+  width: 100%;
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 100px;
+  padding-bottom: 150px;
+}
+
+.hero-map-container {
+  position: relative;
+  width: 100%;
+  max-width: 700px;
+}
+
+.map-tooltip {
+  position: absolute;
+  top: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+/* Overlay that dims the background */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  animation: fadeIn 0.2s ease;
+}
+
+/* The popup card */
+.modal {
+  background: rgba(20, 40, 20, 0.92);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 16px;
+  padding: 2rem;
+  width: 360px;
+  max-width: 90vw;
+  position: relative;
+  animation: popIn 0.25s ease;
+  color: white;
+}
+
+.panel-close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.1rem;
+  cursor: pointer;
+  opacity: 0.6;
+  line-height: 1;
+}
+
+.panel-close:hover { opacity: 1; }
+
+.panel-country {
+  font-size: 1.6rem;
+  margin: 0 0 1.2rem;
+  color: #E8A876;
+}
+
+.panel-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.7rem;
+  font-size: 0.9rem;
+  border-bottom: 1px solid rgba(255,255,255,0.07);
+  padding-bottom: 0.7rem;
+}
+
+.panel-label { opacity: 0.55; }
+
+.panel-value {
+  font-weight: 600;
+  text-align: right;
+  max-width: 200px;
+}
+
+.panel-fact {
+  margin-top: 1rem;
+  font-style: italic;
+  font-size: 0.85rem;
+  opacity: 0.75;
+  border-left: 2px solid #E8A876;
+  padding-left: 0.75rem;
+  line-height: 1.6;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes popIn {
+  from { opacity: 0; transform: scale(0.92); }
+  to   { opacity: 1; transform: scale(1); }
 }
