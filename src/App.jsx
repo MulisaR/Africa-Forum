@@ -8,7 +8,7 @@ function App() {
 const leaves = Array.from({ length: 20 }, (_, i) => ({
   id: i,
   left: `${Math.random() * 100}%`,
-  animationDuration: `${4 + Math.random() * 6}s`,
+  animationDuration: `${20 + Math.random() * 6}s`,
   animationDelay: `${Math.random() * 8}s`,
   fontSize: `${14 + Math.random() * 16}px`,
 }));

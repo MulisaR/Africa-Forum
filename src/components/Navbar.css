@@ -12,6 +12,7 @@
 
   height: 90px;
   padding: 0 2rem;
+  position: fixed;
 }
 
 .navbar h1 {
