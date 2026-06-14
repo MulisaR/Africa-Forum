@@ -2,6 +2,7 @@ import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import ContactForm from "./components/ContactForm";
 import baobab from "./assets/baobab.png";
+import AboutUS from "./components/AboutUS"
 import './App.css';
 
 function App() {
@@ -31,6 +32,7 @@ const leaves = Array.from({ length: 20 }, (_, i) => ({
         <img src={baobab} className="baobab-tree" alt="baobab backgroung" />
       <Navbar />
       <Hero />
+       <AboutUS />
       <ContactForm />
     </div>
   );
