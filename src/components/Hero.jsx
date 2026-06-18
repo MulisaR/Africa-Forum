@@ -118,10 +118,18 @@ export default function Hero() {
   };
 
   return (
-    <section className="hero">
+    <section className="hero" id="map">
+        <div className="hero-content">
+            <div className="hero-heading">
+                <h2>Explore Africa by its Markets</h2>
+                <p>
+                    Click any country to access economic indicators, investment opportunities, regulatory insights, and sector data
+                </p>
+            </div>
       <div className="hero-map-container">
         <div ref={mapRef} style={{ width: "100%", height: "100%" }} />
         {hovered && <div className="map-tooltip">{hovered}</div>}
+      </div>
       </div>
 
       {selected && (

@@ -38,7 +38,7 @@ export default function ContactForm() {
   };
 
   return (
-    <section className="contact-section">
+    <section className="contact-section" id='contact'>
       <div className="contact-intro">
         <h2 className="contact-title">Get in Touch</h2>
         <p className="contact-description">

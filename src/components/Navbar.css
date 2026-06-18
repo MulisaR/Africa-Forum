@@ -1,31 +1,51 @@
 .navbar {
-  width: 100%;
-  background: black;
-  color: white;
-
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-
-  box-sizing: border-box;
-  list-style: none;
-
-  height: 90px;
-  padding: 0 2rem;
-  position: fixed;
+width: 100%;
+background: white;
+color: white;
+display: flex;
+justify-content: space-between;
+align-items: center;
+box-sizing: border-box;
+height: 90px;
+padding: 0 2rem;
+position: fixed;
+top: 0;
+z-index: 1000;
+gap: 2rem;
 }
-
 .navbar h1 {
   margin: 0;
-  font-size: 2rem;
-  color: white;
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: black;
 }
-
 .navbar ul {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  display: flex;
-  gap: 2rem;
-  font-size: 1.1rem;
+margin-left: auto;
+padding: 0;
+list-style: none;
+display: flex;
+gap: 2rem;
+font-size: 1rem;
+color: black;
+}
+.navbar ul li {
+cursor: pointer;
+opacity: 0.85;
+transition: opacity 0.2s ease;
+}
+.navbar ul li:hover {
+opacity: 1;
+}
+.navbar-cta {
+background: #3ddc97;
+color: #06031c;
+border: none;
+padding: 0.6rem 1.4rem;
+border-radius: 6px;
+font-size: 0.9rem;
+font-weight: 600;
+cursor: pointer;
+}
+.navbar-cta:hover {
+opacity: 0.9;
 }

@@ -1,16 +1,21 @@
 import './Navbar.css'
 
 function Navbar() {
+  const scrollTo = (id) => {
+    document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
+  };
+
   return (
     <nav className="navbar">
       <h1>The Africa Forum</h1>
       <ul>
-        {/*<li>Map</li>
-        //<li>About us</li>
-        //<li>Contact Us</li>*/}
+        <li onClick={() => scrollTo("map")}>Map</li>
+        <li onClick={() => scrollTo("about")}>About Us</li>
       </ul>
+      <button className="navbar-cta" onClick={() => scrollTo("contact")}>
+        Contact Us
+      </button>
     </nav>
   );
 }
-
 export default Navbar;

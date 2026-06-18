@@ -1,0 +1,25 @@
+.Intro {
+  width: 100%;
+  min-height: 70vh;
+  background: #0b062f;
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  padding: 7rem 2rem 4rem;
+}
+.intro-content {
+  max-width: 600px;
+}
+.Intro h1 {
+  margin: 0 0 1.2rem;
+  font-size: 2.75rem;
+  font-weight: 700;
+  line-height: 1.25;
+  color: #fff;
+}
+.Intro p {
+  color: #b8b8c4;
+  line-height: 1.8;
+  margin-bottom: 2rem;
+  font-size: 1rem;
+}
