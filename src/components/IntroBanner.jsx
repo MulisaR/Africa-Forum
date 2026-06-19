@@ -2,7 +2,7 @@ import "./IntroBanner.css";
 
 function IntroBanner() {
   return (
-    <section className="Intro">
+    <section className="Intro" id="home">
       <div className="intro-content">
         <h1>By 2040 a quarter of the world's population will be African.</h1>
         <p>

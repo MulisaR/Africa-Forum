@@ -7,7 +7,7 @@ function Navbar() {
 
   return (
     <nav className="navbar">
-      <h1>The Africa Forum</h1>
+      <h1 onClick={() => scrollTo("home")}>The Africa Forum</h1>
       <ul>
         <li onClick={() => scrollTo("map")}>Map</li>
         <li onClick={() => scrollTo("about")}>About Us</li>
