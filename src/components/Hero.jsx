@@ -10,12 +10,14 @@ export default function Hero() {
   const pathsRef = useRef([]);
 
   const fetchCountryData = async (id, name) => {
+    /*Uses the id and name provdied directly from the scg image, code is below*/
     setSelected({id, name});
     setCountryData(null);
     setLoading(true);
     try {
-    const baseUrl = `https://api.worldbank.org/v2/country/${id}`;
+    const baseUrl = `https://api.worldbank.org/v2/country/${id}`; /* API url used for the country info*/
     const indicators = [
+    /* A list of the indicators we have chosen to show on the website*/
       "SP.POP.TOTL",
       "SP.DYN.LE00.IN",
       "NY.GDP.PCAP.CD",
@@ -41,7 +43,9 @@ export default function Hero() {
     const [pop, life, gdpPerCapita, school, co2, electric, internet, unemployment, gdp] =
       indicatorJsons.map((j) => j[1]?.[0]?.value);
 
+
     setCountryData({
+    /* Sets the info received from the API to the variables needed*/
       name: info?.name || name,
       capital: info?.capitalCity || "—",
       region: info?.region?.value || "—",
@@ -81,9 +85,11 @@ export default function Hero() {
         pathsRef.current = paths;
 
         paths.forEach((path) => {
-          const id = path.getAttribute("data-id") || "";
+         /* This code takes the svg attributes and assigns them to id and name to match with the API*/
+          const id = path.getAttribute("data-id") || ""; 
           const name = path.getAttribute("data-name") || id;
 
+          /* This code applies to the svg, e.g. the fill is what the countries will be coloured, stroke is the outline, etc...*/
           path.style.fill = "transparent";
           path.style.stroke = "rgba(0, 0, 0, 0.9)";
           path.style.strokeWidth = "0.8";
@@ -151,10 +157,6 @@ export default function Hero() {
                     <div className="panel-row">
                         <span className="panel-label">Region</span>
                         <span className="panel-value">{countryData.region || "-" }</span>
-                    </div>
-                    <div className="panel-row">
-                        <span className="panel-label">Income Level</span>
-                        <span className="panel-value">{countryData.incomeLevel || "-" }</span>
                     </div>
 
                     <div className="panel-section-title">People</div>

@@ -7,7 +7,7 @@ import IntroBanner from "./components/IntroBanner";
 
 function App() {
   return (
-    <div className="page">
+    <div className="page"> {/* page layout with sections in order */}
         <Navbar />
       <IntroBanner/>
       <Hero />

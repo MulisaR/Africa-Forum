@@ -1,6 +1,7 @@
 import './Navbar.css'
 
 function Navbar() {
+    {/* Click text on navbar to autoscroll to that section of the page */}
   const scrollTo = (id) => {
     document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
   };

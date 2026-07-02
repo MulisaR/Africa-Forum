@@ -4,6 +4,7 @@ import "./ContactForm.css"
 export default function ContactForm() {
   const [result, setResult] = useState("");
 
+  /* The code that checks all proper contact us information is inputed then makes the post request to the web3forms API*/
   const onSubmit = async (event) => {
     event.preventDefault();
     const formData = new FormData(event.target);
