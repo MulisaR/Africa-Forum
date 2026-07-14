@@ -6,17 +6,26 @@
   align-items: center;
   box-sizing: border-box;
   padding: 7rem 2rem 4rem;
+  flex-direction: column;
 }
 .intro-content {
-  max-width: 600px;
+  max-width: 1000px;
+  text-align: center;
+}
+
+.introText {
+    max-width: 100%;
+    text-align: center;
+    margin-left: 50px;
 }
 .Intro h1 {
   margin: 0 0 1.2rem;
-  font-size: 2.75rem;
+  font-size: 3rem;
   font-weight: 700;
   line-height: 1.25;
   color: #fff;
 }
+
 .Intro p {
   color: #b8b8c4;
   line-height: 1.8;

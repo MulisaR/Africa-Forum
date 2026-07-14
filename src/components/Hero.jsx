@@ -127,9 +127,9 @@ export default function Hero() {
     <section className="hero" id="map">
         <div className="hero-content">
             <div className="hero-heading">
-                <h2>Explore Africa by its Markets</h2>
+                <h2>Explore Africa by its Markets - A demo of our 3D interactive map</h2>
                 <p>
-                    Click any country to access economic indicators, investment opportunities, regulatory insights, and sector data
+                    Click any country to access general, population, economic and infastructural indicators.
                 </p>
             </div>
       <div className="hero-map-container">
